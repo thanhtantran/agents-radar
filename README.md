@@ -39,7 +39,7 @@ Các dự án liên quan trong lĩnh vực AI agent được theo dõi cùng đ�
 | OpenClaw  | [openclaw/openclaw](https://github.com/openclaw/openclaw)               | Dự án OpenClaw (tham chiếu trong hệ sinh thái) |
 | NanoBot   | [HKUDS/nanobot](https://github.com/HKUDS/nanobot)                       | AI agent framework |
 | Zeroclaw  | [zeroclaw-labs/zeroclaw](https://github.com/zeroclaw-labs/zeroclaw)     | Alternative agent |
-| PicoClaw  | [sipeed/picoclaw](https://github.com/sipeed/picoclaw)                   | Lightweight agent |
+| PicoClaw  | [afjcjsbx/picoclaw](https://github.com/afjcjsbx/picoclaw)               | Lightweight agent |
 | NanoClaw  | [qwibitai/nanoclaw](https://github.com/qwibitai/nanoclaw)               | Nano-scale agent |
 | NullClaw  | [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw)               | Project in the claw family |
 | IronClaw  | [nearai/ironclaw](https://github.com/nearai/ironclaw)                   | Robust agent implementation |

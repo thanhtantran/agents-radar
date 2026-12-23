@@ -26,7 +26,7 @@ openclaw_peers:
     repo: zeroclaw-labs/zeroclaw
     name: Zeroclaw
   - id: picoclaw
-    repo: sipeed/picoclaw
+    repo: afjcjsbx/picoclaw
     name: PicoClaw
   - id: nanoclaw
     repo: qwibitai/nanoclaw
