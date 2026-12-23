@@ -52,7 +52,7 @@ const DEFAULT_HERMES_PEERS: RepoConfig[] = [
   { id: "openclaw", repo: "openclaw/openclaw", name: "OpenClaw", paginated: true },
   { id: "nanobot", repo: "HKUDS/nanobot", name: "NanoBot" },
   { id: "zeroclaw", repo: "zeroclaw-labs/zeroclaw", name: "Zeroclaw" },
-  { id: "picoclaw", repo: "sipeed/picoclaw", name: "PicoClaw" },
+  { id: "picoclaw", repo: "afjcjsbx/picoclaw", name: "PicoClaw" },
   { id: "nanoclaw", repo: "qwibitai/nanoclaw", name: "NanoClaw" },
   { id: "nullclaw", repo: "nullclaw/nullclaw", name: "NullClaw" },
   { id: "ironclaw", repo: "nearai/ironclaw", name: "IronClaw" },
