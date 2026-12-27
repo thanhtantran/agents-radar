@@ -1,6 +1,14 @@
 {
-  "generated": "2026-12-26T02:03:37.612Z",
+  "generated": "2026-12-27T02:03:54.860Z",
   "dates": [
+    {
+      "date": "2026-12-27",
+      "reports": [
+        "ai-agents-vi",
+        "ai-embedded-vi",
+        "ai-trending-vi"
+      ]
+    },
     {
       "date": "2026-12-26",
       "reports": [
